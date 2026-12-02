@@ -2,7 +2,7 @@
 
 A Flask REST API for music discovery, built on the [Last.fm API](https://www.last.fm/api). It finds similar tracks, similar artists, and top tracks by genre, and can re-sort the results by similarity, track popularity, or artist popularity.
 
-**Status: in progress.** 
+**Status: ON HOLD - This project was built on the Last.fm API because it was free and accessible to everyone. As of December 1st 2026, creating/maintaining an active API key requires a Last.fm Pro subscription.**
 
 The backend API works. There is no frontend yet.
 
